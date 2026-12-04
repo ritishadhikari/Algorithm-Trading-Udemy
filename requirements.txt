@@ -1,35 +1,16 @@
 notebook
-cycler
-icu
 matplotlib
 mkl
 numpy
 pandas
 pandas-datareader
-patsy
-pyparsing
-python
-python-dateutil
-pytz
-qt
-requests
-requests-file
-requests-ftp
 scipy
 setuptools
 sip
 six
 statsmodels
 tk
-vs2015_runtime
-wheel
-zlib
-certifi
-chardet
-idna
-inflection
 more-itertools
-quandl
 urllib3
 
 
