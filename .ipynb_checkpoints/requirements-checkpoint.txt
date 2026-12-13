@@ -1,0 +1,17 @@
+notebook
+matplotlib
+mkl
+numpy
+pandas
+pandas-datareader
+scipy
+setuptools
+sip
+six
+statsmodels
+tk
+more-itertools
+urllib3
+html5lib
+openpyxl
+sqlalchemy

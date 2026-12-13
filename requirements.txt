@@ -12,5 +12,6 @@ statsmodels
 tk
 more-itertools
 urllib3
-
-
+html5lib
+openpyxl
+sqlalchemy
