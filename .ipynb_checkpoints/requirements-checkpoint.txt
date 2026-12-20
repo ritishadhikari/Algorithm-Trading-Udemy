@@ -15,3 +15,4 @@ urllib3
 html5lib
 openpyxl
 sqlalchemy
+yfinance
