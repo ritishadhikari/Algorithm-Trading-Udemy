@@ -6,3 +6,14 @@ Sharpe Ratio:
         - SR of 1-2 is considered generally good
         - SR of 2-3 is considered very good
         - SR above 3 is considered excellent
+
+Sortino Ratio:
+    -  Sortino Ratio=(Mean Asset Return - Risk Free Return)/(Std. Dev. of Downside Returns)
+
+Kurtosis is a measure of the "tailedness" of the probability distribution of a real-valued random variable
+
+Skewness is a measure of the assymetry of the probability distribution of a real-valued random variable
+
+Probabilistic Sharp Ratio (PSR):
+    - The PSR takes into account the skew and kurtosis of returns to return a Sharpe Ratio in probability terms
+    - Taking into account skewness and kurtosis allows us to express the Sharpe Ratio in probability terms (eg. 95% chance of SR of 1.6)

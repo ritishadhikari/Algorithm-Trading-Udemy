@@ -1,0 +1,14 @@
+Sharpe Ratio:
+    - Sharpe Ratio=(Expected Asset Return - Expected Risk Free Return)/(Standard Deviation of Asset Returns)
+    - Sharpe Ratio~~(Mean Asset Return)/(Std Dev. of Asset Returns)
+    - Qualifications:
+        - SR of 0-1 is considered sub-optimal
+        - SR of 1-2 is considered generally good
+        - SR of 2-3 is considered very good
+        - SR above 3 is considered excellent
+
+Sortino Ratio:
+    -  Sortino Ratio=(Mean Asset Return - Risk Free Return)/(Std. Dev. of Downside Returns)
+
+Probabilistic Sharp Ratio:
+    - 
